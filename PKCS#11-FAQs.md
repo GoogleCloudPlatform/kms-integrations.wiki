@@ -4,7 +4,7 @@
 *   Additional technical documentation can be found in the
     [Github user guide](https://github.com/GoogleCloudPlatform/kms-integrations/blob/master/kmsp11/docs/user_guide.md)
 
-## Common Issues / FAQ
+## Common Issues
 
 Issues                                                                       | Guidelines
 ---------------------------------------------------------------------------- | ----------
@@ -29,3 +29,7 @@ enable additional levels of logging through a range of environment variables.
 See the
 [gRPC troubleshooting guide](https://github.com/grpc/grpc/blob/master/TROUBLESHOOTING.md)
 for more info.
+
+## Tips
+
+* To load a different CryptoKeyVersion using URIs, see the answer to [Issue #12](https://github.com/GoogleCloudPlatform/kms-integrations/issues/12)
